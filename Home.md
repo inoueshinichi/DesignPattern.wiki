@@ -1,3 +1,4 @@
-Welcome to the DesignPattern wiki!
+MSVCコンパイラのコンパイラオプション  
 
-MSVCコンパイラの
+aaa
+
